@@ -1041,6 +1041,7 @@
 | API                                                                                                          | 설명                        | 인증     | HTTPS | CORS |
 | ------------------------------------------------------------------------------------------------------------ | --------------------------- | -------- | ----- | ---- |
 | [1Forge](https://1forge.com/forex-data-api/api-documentation)                                                | 외환시장 데이터             | `apiKey` | ○     | ?    |
+| [AllRatesToday](https://allratestoday.com/docs/)                                                             | 160개 이상 통화의 실시간 및 과거 환율, 중앙은행 공식 환율 | `apiKey` | ○     | ✕    |
 | [Currencylayer](https://currencylayer.com/documentation)                                                     | 교환비율과 통화변환         | `apiKey` | ○     | ?    |
 | [Czech National Bank](https://www.cnb.cz/cs/financni_trhy/devizovy_trh/kurzy_devizoveho_trhu/denni_kurz.xml) | 교환비율 모음               | ✕        | ○     | ?    |
 | [ExchangeRate-API](https://www.exchangerate-api.com)                                                         | 무료 통화변환               | ✕        | ○     | ○    |
