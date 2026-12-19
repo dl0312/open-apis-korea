@@ -1018,6 +1018,7 @@
 | API                                                                                                                             | 설명                               | 인증     | HTTPS | CORS |
 | ------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------- | ----- | ---- |
 | [Eventbrite](https://www.eventbrite.com/developer/v3/)                                                                          | 행사를 찾아보세요                  | `OAuth`  | ○     | ?    |
+| [Korea Public Events](https://maldives7700-commits.github.io/openapi.json)                                                      | 공공기관·지자체 경품 이벤트 정보를 제공합니다. 응답에는 별도의 sponsored 광고 객체가 포함됩니다. CC BY 4.0 | ✕        | ○     | ○    |
 | [Picatic](http://developer.picatic.com/?utm_medium=web&utm_source=github&utm_campaign=public-apis%20repo&utm_content=toddmotto) | 어디서든 티켓을 팔아보세요.        | `apiKey` | ○     | ?    |
 | [Ticketmaster](http://developer.ticketmaster.com/products-and-docs/apis/getting-started/)                                       | 행사, 명소 또는 장소를 검색합니다. | `apiKey` | ○     | ?    |
 
