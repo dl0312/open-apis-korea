@@ -1018,6 +1018,7 @@
 | API                                                                                                                             | 설명                               | 인증     | HTTPS | CORS |
 | ------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | -------- | ----- | ---- |
 | [Eventbrite](https://www.eventbrite.com/developer/v3/)                                                                          | 행사를 찾아보세요                  | `OAuth`  | ○     | ?    |
+| [Korea Public Events](https://maldives7700-commits.github.io/llms.txt) | 공공기관·지자체 경품 이벤트의 마감일·경품·공식 링크와 2026~2027년 공휴일 정보를 매일 갱신 | ✕ | ○ | ○ |
 | [Picatic](http://developer.picatic.com/?utm_medium=web&utm_source=github&utm_campaign=public-apis%20repo&utm_content=toddmotto) | 어디서든 티켓을 팔아보세요.        | `apiKey` | ○     | ?    |
 | [Ticketmaster](http://developer.ticketmaster.com/products-and-docs/apis/getting-started/)                                       | 행사, 명소 또는 장소를 검색합니다. | `apiKey` | ○     | ?    |
 
