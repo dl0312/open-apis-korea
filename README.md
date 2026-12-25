@@ -590,6 +590,7 @@
 | [NFL Arrests](http://nflarrest.com/api/)                                     | NFL 어레스트의 데이터                                                      | ✕               | ✕     | ?    |
 | [NHL Records and Stats](https://gitlab.com/dword4/nhlapi)                    | NHL 기록 데이터 및 통계                                                    | ✕               | ○     | ?    |
 | [Pro Motocross](http://promotocrossapi.com)                                  | 출발 관문에 있는 모든 레이서의 RESTful AMA 프로 모토크로스 랩타임          | ✕               | ✕     | ?    |
+| [SportScore](https://sportscore.com/developers/)                             | 축구, 농구, 크리켓, 테니스 점수와 순위 ("Powered by SportScore" 링크 필수) | ✕               | ○     | ○    |
 | [Strava](https://strava.github.io/api/)                                      | 운동선수, 활동 등과 연결합니다.                                            | `OAuth`         | ○     | ?    |
 | [SuredBits](https://suredbits.com/api/)                                      | 팀, 플레이어, 게임, 점수 및 통계를 포함한 스포츠 데이터를 검색합니다.      | ✕               | ✕     | ✕    |
 | [TheSportsDB](https://www.thesportsdb.com/api.php)                           | 크라우드 소스를 통한 스포츠 자료 및 아트워크                               | `apiKey`        | ○     | ○    |
