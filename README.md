@@ -586,6 +586,7 @@
 | [Football Prediction](https://boggio-analytics.com/fp-api/)                  | 다가오는 축구 경기, 승산, 결과 및 통계 예측                                | `X-Mashape-Key` | ○     | ?    |
 | [Football-Data.org](http://api.football-data.org/index)                      | 축구 데이터                                                                | ✕               | ✕     | ?    |
 | [JCDecaux Bike](https://developer.jcdecaux.com/)                             | JCDecaux의 셀프 서비스 자전거                                              | `apiKey`        | ○     | ?    |
+| [Korean League Standings](https://thesportswave.net/developers) | KBO·K리그·프로농구·프로배구의 리그별 순위와 한영 구단명 조회 | ✕ | ○ | ○ |
 | [NBA Stats](https://any-api.com/nba_com/nba_com/docs/API_Description)        | 현재 및 과거 NBA 통계                                                      | ✕               | ○     | ?    |
 | [NFL Arrests](http://nflarrest.com/api/)                                     | NFL 어레스트의 데이터                                                      | ✕               | ✕     | ?    |
 | [NHL Records and Stats](https://gitlab.com/dword4/nhlapi)                    | NHL 기록 데이터 및 통계                                                    | ✕               | ○     | ?    |
